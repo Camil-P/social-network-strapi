@@ -1,4 +1,13 @@
 export default [
+    {
+    name: 'strapi::cors',
+    config: {
+      origin: ['http://localhost:3000', 'http://localhost:8081'], // your app origins
+      methods: ['GET','POST','PUT','PATCH','DELETE','OPTIONS'],
+      headers: ['Content-Type','Authorization','Origin','Accept'],
+      keepHeaderOnError: true,
+    },
+  },
   'strapi::logger',
   'strapi::errors',
   'strapi::security',
